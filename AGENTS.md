@@ -19,7 +19,7 @@ These rules apply to coursework maintained in this repository.
 - Follow the assignment's language, attribution, and assistance requirements.
 - Preserve unrelated work and prepared deliverables. Review changes before
   committing, pushing, or submitting.
-- Start added notebook answer text with `__Answer__`; leave original questions
-  and code comments unchanged by this formatting rule.
+- Preserve the notebook's original answer headings, such as `**Your answer.**`,
+  and write answers beneath them.
 - Use the reference PDFs in `sources/` as the primary authority for linear
   algebra topics, alongside assignment-specific requirements.
