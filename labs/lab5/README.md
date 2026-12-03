@@ -8,8 +8,8 @@
 ## Completion and reproducibility
 
 - [Core A](Lab5-CoreA-iterative-solvers.ipynb) — A1–A3 ran top to bottom from a clean kernel. Outputs are saved.
-- [Core B](Lab5-CoreB-randomized-spectral.ipynb) — completion and clean-kernel verification pending in this checkout.
-- **Extension:** E1 unattempted.
+- [Core B](Lab5_CoreB_randomized_spectral.ipynb) — B1–B2 ran top to bottom from a clean kernel. Outputs are saved.
+- **Extension:** none (neither E1 nor E2 attempted).
 - **Late days used:** 0.
 
 ## Software versions
