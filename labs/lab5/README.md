@@ -8,7 +8,7 @@
 ## Completion and reproducibility
 
 - [Core A](Lab5-CoreA-iterative-solvers.ipynb) — A1–A3 ran top to bottom from a clean kernel. Outputs are saved.
-- [Core B](Lab5_CoreB_randomized_spectral.ipynb) — B1–B2 ran top to bottom from a clean kernel. Outputs are saved.
+- [Core B](Lab5-CoreB-randomized-spectral.ipynb) — B1–B2 ran top to bottom from a clean kernel. Outputs are saved.
 - **Extension:** none (neither E1 nor E2 attempted).
 - **Late days used:** 0.
 
@@ -16,8 +16,8 @@
 
 | Library | Core A | Core B |
 |---|---|---|
-| Python | 3.14.6 | 3.14.6 |
-| NumPy | 2.5.3 | 2.5.3 |
-| SciPy | 1.18.1 | 1.18.1 |
-| Matplotlib | 3.11.2 | 3.11.2 |
-| scikit-learn | — | 1.9.1 |
+| Python | 3.14.6 | 3.13.18 |
+| NumPy | 2.5.3 | 2.4.6 |
+| SciPy | 1.18.1 | 1.16.3 |
+| Matplotlib | 3.11.2 | 3.10.0 |
+| scikit-learn | — | 1.6.1 |
